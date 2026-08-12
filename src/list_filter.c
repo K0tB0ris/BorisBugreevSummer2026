@@ -3,7 +3,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-// Создание нового узла
+// Создание списка
 struct Node *createNode(int32_t value) {
 	struct Node *newNode = (struct Node *)malloc(sizeof(struct Node));
 	if (newNode == NULL) {
@@ -53,7 +53,7 @@ void removeDuplicates(struct Node *head) {
 	return;
 }
 
-// Печать списка
+// Вывод списка
 void printList(struct Node *head) {
 	struct Node *current = head;
 	while (current != NULL) {
